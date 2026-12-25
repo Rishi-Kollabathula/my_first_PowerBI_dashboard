@@ -1,0 +1,19 @@
+# Power BI specific
+*.pbix.backup
+*.log
+temp_*
+cache_*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.temp
