@@ -1,7 +1,7 @@
 # Power BI Dashboard Project
 
 ## Overview
-This project contains a Power BI dashboard created as part of my learning journey with Power BI.
+This project contains a Power BI dashboard created as part of my learning journey with Power BI. The dashboard visualizes sales data with interactive charts and visualizations.
 
 ## Project Structure
 ```
@@ -21,6 +21,11 @@ To view and edit this dashboard:
 2. Open it in Power BI Desktop
 3. Connect to your data sources
 4. Refresh the data to see the latest insights
+
+## Dashboard Preview
+Here's what the dashboard looks like:
+
+![Sales Dashboard 2026]("C:\Users\rishi\Projects\PowerBI projects\My_First_Dashboard\screenshot\my_first_powerbi_dashboard.png")
 
 ## Prerequisites
 - Power BI Desktop (free version available)
