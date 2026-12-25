@@ -25,7 +25,7 @@ To view and edit this dashboard:
 ## Dashboard Preview
 Here's what the dashboard looks like:
 
-![Sales Dashboard 2026]("C:\Users\rishi\Projects\PowerBI projects\My_First_Dashboard\screenshot\my_first_powerbi_dashboard.png")
+![Sales Dashboard 2026]("my_first_powerbi_dashboard.png")
 
 ## Prerequisites
 - Power BI Desktop (free version available)
